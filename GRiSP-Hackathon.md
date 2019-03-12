@@ -48,7 +48,7 @@ Functions for reading temperature/humidity via ds18b20 (one wire) or Pmod Hygro 
 
 ### Useful links:
 
-* [GRiSP Wiki](https://github.com/grisp/grisp/wiki)
+* [GRiSP Wiki](https://github.com/grisp/grisp/wiki) - more info on how to start working with GRiSP
 * [GRiSP Github](https://github.com/grisp) & [GRiSP Specs](https://www.grisp.org/specs/)
 * [1-Wire Digital Thermometer ](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
 * [Pmod HYGRO](https://reference.digilentinc.com/_media/reference/pmod/pmodhygro/pmod-hygro-rm.pdf)
