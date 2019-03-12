@@ -1,17 +1,54 @@
 ## Problem description
 
+* real-time visualisation - lack of RTC
+* notifications - GSM router
+* local
+
+
 ### First steps:
 
 * clone the repo :)
+* install [GRiSP Plugin](https://github.com/grisp/rebar3_grisp);
 * add your IP and hostname to `$REPO/grisp/grisp_base/files/erl_inetrc`;
+* change `hostname` in `grisp/grisp_base/files/grisp.ini.mustache`;
 * add the network SSID and the password to `$REPO/grisp/grisp_base/files/wpa_supplicant.conf`;
-* deploy on SD card: `rebar3 grisp deploy --relname rolnik --relvsn 0.1.0`;
-* put SD card into GRiSP board, plug it into you macbook and press reset button;
-* 
+* deploy on SD card: 
+```
+rebar3 grisp deploy --relname rolnik --relvsn 0.1.0
+```
+* put SD card into GRiSP board, plug it into your macbook and press reset button;
+* [connect over serial](https://github.com/grisp/grisp/wiki/Connecting-over-Serial) to find out GRiSP's IP;
+
+### Remote shell: 
+* add GRiSP's IP and hostname to your `/etc/hosts` file;
+* start remote shell:
+```
+erl -sname my_remote_shell -remsh name@board -setcookie cookie
+```
+* to load modules start another shell in `$REPO` directory:
+```
+rebar3 as test shell --sname my_dev_node --setcookie cookie
+```
+
+```
+(my_dev_node@Host)3> r3:do(compile).
+Verifying dependencies...
+Compiling grisp
+Compiling my_project
+ok
+(my_dev_node@Host)4> nl(my_module).
+```
+
+### Example
+
+Simple example with the use of ds18b20 thermometer can be found in `$REPO/src/rolnik_example.erl`.
+Functions for reading temperature/humidity via ds18b20 (one wire) or Pmod Hygro (i2c) are provided in `$REPO/src/rolnik_device.erl` file.
+
 
 
 ### Useful links:
 
+* [GRiSP Wiki](https://github.com/grisp/grisp/wiki)
 * [GRiSP Github](https://github.com/grisp) & [GRiSP Specs](https://www.grisp.org/specs/)
 * [1-Wire Digital Thermometer ](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
 * [Pmod HYGRO](https://reference.digilentinc.com/_media/reference/pmod/pmodhygro/pmod-hygro-rm.pdf)
