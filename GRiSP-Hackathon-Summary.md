@@ -13,8 +13,8 @@ Sebastian, Kacper, Paweł for live monitoring system, presented with set-up of a
 additionally notifications on slack when the temperature in the greenhouses reeches the configurable level.
 
 ### 2nd place 
-Piotrek, Radek, Zosia for live monitoring system, presented only with one station due to network issues,
-but with the possibility of adding the stations dynamically through user-friendly interface.
+Piotrek, Radek, Zosia for live monitoring system [Szklarnia Plus](https://github.com/fenek/2018.05_erlang), presented only with one station due to network issues,
+but with the possibility of adding the stations dynamically through user-friendly interface. 
 
 Project architecture: 
 
@@ -24,8 +24,6 @@ Project architecture:
 
 * **front-end**: pure JS application, graphs and fields for adding multiple specific GRiSP board to the dashboard.
 
-
-[code](https://github.com/fenek/2018.05_erlang)
 
 ### 3rd place
 Alek, Michał and Bartek for live monitoring system with great prospects.
