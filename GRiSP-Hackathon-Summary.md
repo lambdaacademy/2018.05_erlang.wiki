@@ -17,7 +17,7 @@ Piotrek, Radek, Zosia for live monitoring system, presented only with one statio
 but with the possibility of adding the stations dynamically through user-friendly interface.
 
 ### 3rd place
-Alek, Michał and Bartek for live monitoring system with great prospects
+Alek, Michał and Bartek for live monitoring system with great prospects.
 
 
 
