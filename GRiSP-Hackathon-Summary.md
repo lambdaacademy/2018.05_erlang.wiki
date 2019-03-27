@@ -18,15 +18,14 @@ but with the possibility of adding the stations dynamically through user-friendl
 
 Project architecture: 
 
-[Backend](https://github.com/fenek/2018.05_erlang)
 * **underneath**: an Erlang node running on (every) GRiSP board responsible for periodic temperature checks;
 
 * **mid-layer**: a Cowboy HTTP server polling GRiSP boards, exposing endpoints for adding new boards and fetching measurements;
 
-
-[Frontend]
 * **front-end**: pure JS application, graphs and fields for adding multiple specific GRiSP board to the dashboard.
 
+
+[code](https://github.com/fenek/2018.05_erlang)
 
 ### 3rd place
 Alek, Michał and Bartek for live monitoring system with great prospects.
