@@ -1,5 +1,7 @@
 During the Hackathon three teams were fighting hard to deliver solutions for the farmers in need.
-All of the soultions allow farmers to monitor temperature/humidity in their greenhouses.
+A thourough problem description is [here](https://github.com/lambdaacademy/2018.05_erlang/wiki/GRiSP-Hackathon#problem-description).
+All of the solutions allow farmers to monitor temperature/humidity in their greenhouses and view the results
+on whichever devices they have. Although the hackathon lasted only for 8 hours, the results are really impressive!
 
 The Jury was taking into account three aspects: 
 * technical advancement,
